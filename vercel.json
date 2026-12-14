@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/connect",
+      "destination": "/api/connect"
+    },
+    {
+      "source": "/api/connect",
+      "destination": "/api/connect"
+    },
+    {
+      "source": "/generate",
+      "destination": "/api/generate"
+    },
+    {
+      "source": "/api/generate",
+      "destination": "/api/generate"
+    },
+    {
+      "source": "/keys",
+      "destination": "/api/keys"
+    },
+    {
+      "source": "/api/keys",
+      "destination": "/api/keys"
+    }
+  ]
+}

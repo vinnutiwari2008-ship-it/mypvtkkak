@@ -1,0 +1,10 @@
+{
+  "name": "sentinel-key-verification-server",
+  "version": "1.0.0",
+  "description": "Vercel License Key Verification Backend Server for ADMIN SERVER / SentinelVPN",
+  "main": "api/connect.js",
+  "scripts": {
+    "start": "node api/connect.js"
+  },
+  "dependencies": {}
+}

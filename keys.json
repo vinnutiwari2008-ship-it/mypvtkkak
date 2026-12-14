@@ -1,0 +1,20 @@
+{
+  "ADMIN-KEY-2026": {
+    "game": "PUBG",
+    "expired_date": "2030-12-31 23:59:59",
+    "max_devices": 100,
+    "status": "ACTIVE"
+  },
+  "VIP-KEY-8888": {
+    "game": "PUBG",
+    "expired_date": "2027-01-01 00:00:00",
+    "max_devices": 5,
+    "status": "ACTIVE"
+  },
+  "TEST-KEY-1234": {
+    "game": "PUBG",
+    "expired_date": "2026-12-31 23:59:59",
+    "max_devices": 2,
+    "status": "ACTIVE"
+  }
+}
